@@ -1,5 +1,5 @@
 # EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date:
+## Date:03.12.2026
 
 ## AIM
 To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
@@ -12,65 +12,37 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+ 1. Click Create Sketch and select the Front Plane.
+ 2. Draw a rectangle to form the base shape.
+ 3. Use the Extrude tool to pull the rectangle into a 3D block.
+    <img width="811" height="598" alt="Screenshot 2026-12-03 204805" src="https://github.com/user-attachments/assets/79d819ce-dbcd-47fb-9eea-4fc4417781fd" />
 
-   Select Sketch > Create Sketch.
 
- ### STEP-2:  Select the Sketch Plane
+ 4. Pick the front face of the extruded block and draw a circle.
+ 5. Extrude that circle outward to create a cylindrical shape.
+ <img width="782" height="597" alt="image" src="https://github.com/user-attachments/assets/a06e854b-9394-43ab-948a-21109eeb778a" />
+ 6. Switch to the top view, draw a circle and a square, and position them properly using the dimension tool.
+ <img width="781" height="717" alt="image" src="https://github.com/user-attachments/assets/872a4bcf-7d8a-4562-adcd-f38bf02a25a3" />
 
-   Select the Front (XZ) Plane
+ 7. Extrude both the circle and the square upward.
+ 8. Pick the back surface, draw a rectangle, and set its position using the dimension tool.
+ 9. Extrude this new rectangular shape.
+<img width="838" height="703" alt="image" src="https://github.com/user-attachments/assets/da8b3120-3d45-4167-ae67-8221069d28be" />
 
-### STEP-3: Create a Rectangle 
-
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+ 10. Select the right side and draw a triangle connecting the top of the smaller block to the top of the larger one.
+ 11. Use the Extrude tool on the triangle to complete the 3D model.
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+<img width="597" height="411" alt="image" src="https://github.com/user-attachments/assets/f318f022-5299-490a-911a-e42146269d56" />
+
 
 ## OUTPUT
+
+<img width="938" height="742" alt="image" src="https://github.com/user-attachments/assets/1e0e1f65-1ee6-48e1-82f1-30bb54ff5d33" />
+
+<img width="1062" height="746" alt="image" src="https://github.com/user-attachments/assets/4f2e991f-f4d2-43ca-886c-337de9e99e0b" />
+
+
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
